@@ -1,0 +1,34 @@
+### Get all products
+GET http://localhost:3000/products
+
+### Get product with ID 2
+GET http://localhost:3000/products/2
+
+### Get product with ID 99
+GET http://localhost:3000/products/99
+
+### Create a new product
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+    "name": "Keyboard",
+    "price": 50,
+    "category": "Electronics"
+}
+
+### Test product validation
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+    "name": "Keyboard",
+    "price": "fifty",
+    "category": "Electronics"
+}
+
+### Delete product with ID 2
+DELETE http://localhost:3000/products/2
+
+### Get all products
+GET http://localhost:3000/products
